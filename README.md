@@ -1,6 +1,6 @@
 # Building Your First MCP Server with Rust
 
-Sample code for my [Rust MCP Server](https://davemccollough.com/) blog post. This Rust MCP server exposes a single tool, `count_words`.
+Sample code for my [Rust MCP Server](https://davemccollough.com/2026/12/17/building-your-first-mcp-server-with-rust/) blog post. This Rust MCP server exposes a single tool, `count_words`.
 
 ## Quick start
 
