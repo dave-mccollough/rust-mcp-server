@@ -1,0 +1,10 @@
+[package]
+name = "rust-mcp-server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rmcp = { version = "3.15.0", features = ["transport-io"] }
+schemars = "1.2.3"
+serde = { version = "1.0.230", features = ["derive"] }
+tokio = { version = "1.54.2", features = ["macros", "rt-multi-thread"] }
